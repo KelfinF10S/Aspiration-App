@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ukk_project - Salin",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "ukk_project - Salin (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "ukk_project - Salin (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "backend",
+            "cwd": "backend",
+            "request": "launch",
+            "type": "dart"
+        }
+    ]
+}
